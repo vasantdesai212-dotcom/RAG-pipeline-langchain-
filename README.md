@@ -1,4 +1,4 @@
-# ⚡ The Millionaire Fastlane AI
+# ⚡ The Millionaire Fastlane AI (RAG)
 
 ### Your personal AI interface to *The Millionaire Fastlane*
 
