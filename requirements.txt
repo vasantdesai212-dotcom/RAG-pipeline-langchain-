@@ -1,0 +1,148 @@
+# Core utilities
+python-dotenv
+pydantic
+pydantic-settings
+typing-extensions
+tenacity
+httpx
+requests
+tiktoken
+
+# LangChain and orchestration
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langgraph
+
+# OpenAI
+openai
+langchain-openai
+
+# Google Gemini
+google-genai
+langchain-google-genai
+
+# Groq
+groq
+langchain-groq
+
+# Mistral
+mistralai
+langchain-mistralai
+
+# Hugging Face
+huggingface-hub
+transformers
+sentence-transformers
+
+# ChromaDB
+chromadb
+langchain-chroma
+
+# FAISS
+faiss-cpu
+
+# Qdrant
+qdrant-client
+langchain-qdrant
+
+# Pinecone
+pinecone
+langchain-pinecone
+
+# Weaviate
+weaviate-client
+langchain-weaviate
+
+# Milvus
+pymilvus
+langchain-milvus
+
+# LanceDB
+lancedb
+langchain-lancedb
+
+# Redis
+redis
+langchain-redis
+
+# Elasticsearch and OpenSearch
+elasticsearch
+opensearch-py
+
+# PostgreSQL and pgvector
+psycopg[binary]
+pgvector
+langchain-postgres
+
+# MongoDB
+pymongo
+
+# Supabase
+supabase
+
+# SQLite and SQLAlchemy
+aiosqlite
+sqlalchemy
+
+# Embeddings and reranking
+FlagEmbedding
+cohere
+jina
+voyageai
+fastembed
+onnxruntime
+
+# Document processing
+pypdf
+pymupdf
+python-docx
+python-pptx
+openpyxl
+pandas
+beautifulsoup4
+lxml
+markdown
+unstructured
+
+# Web scraping and search
+trafilatura
+newspaper4k
+firecrawl-py
+tavily-python
+duckduckgo-search
+
+# API and UI
+fastapi
+uvicorn[standard]
+streamlit
+gradio
+
+# RAG evaluation and tracing
+ragas
+deepeval
+langsmith
+arize-phoenix
+mlflow
+prometheus-client
+structlog
+loguru
+
+# Caching and background jobs
+cachetools
+diskcache
+celery
+rq
+apscheduler
+
+# Validation and security
+bleach
+jsonschema
+guardrails-ai
+
+# Testing and code quality
+pytest
+pytest-asyncio
+ruff
+mypy
